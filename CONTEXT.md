@@ -9,7 +9,7 @@ allowed to build applications against which data.
 
 **Software vendor**:
 A Cardinal customer that owns a **Project** and ships an application built on it to its own users. It is the
-"Client" of the iCure General Terms and Conditions and DPA.
+"Client" of the Cardinal General Terms and Conditions and Data Processing Agreement.
 _Avoid_: client, customer (when the meaning is "the company that builds on Cardinal")
 
 **Project owner**:
@@ -18,7 +18,7 @@ _Avoid_: account owner
 
 **End user**:
 A healthcare professional, patient or device user that exists inside a **Software vendor**'s **Project** and reaches
-its data through that vendor's application. Same meaning as "End User" in the iCure DPA (§1.2).
+its data through that vendor's application. Same meaning as "End User" in the Data Processing Agreement (Section 1).
 _Avoid_: client, customer
 
 ### Applications

@@ -265,7 +265,7 @@ or AI-assisted tool on the data of such an application.
 ## Who owns the database
 
 Every Cardinal application has a [project](/cockpit/project) in Cockpit, created by the company that runs the
-application and that accepted the [iCure terms](https://cardinalsdk.com/en/legal/). For a medical application, that's
+application and that accepted the [Cardinal terms](https://cardinalsdk.com/en/legal/). For a medical application, that's
 its software vendor, and the databases the application uses belong to that project.
 
 The account you use to log in to a medical application is a user of the vendor's database. It gives you access to the
@@ -331,14 +331,14 @@ terms you accepted with your vendor, and most vendors forbid connecting software
 the official Cardinal SDK: check your terms or ask your vendor.
 
 The vendor, in turn, has obligations to iCure about who reaches its database. In the
-[iCure General Terms and Conditions and Data Processing Agreement](https://cardinalsdk.com/en/legal/):
+[Cardinal General Terms and Conditions and Data Processing Agreement](https://cardinalsdk.com/en/legal/):
 
-- its users "have received access through the Client's Permission" (GT&C, section 2), and an End User is a person
-  "who uses an application or service of the Client built on the iCure Services" (DPA, section 1.2);
-- it "shall permit access to the iCure Services only to its authorized Users" (GT&C, section 6.5) and must ensure that
+- its users "have received access from the Client" (GT&C, section 2), and an End User is "any person who uses a
+  Client Solution" (DPA, section 1);
+- it "shall permit access to the iCure Services only to its authorized Users" (GT&C, section 6(e)) and must ensure that
   their use complies with the terms (GT&C, section 7.1);
 - it must prevent "tampering or any other unauthorized access" to its project and report unauthorized use to iCure
-  (GT&C, section 6.7).
+  (GT&C, section 6(g)).
 
 An application the vendor didn't authorize is unauthorized use of its project, and the vendor can disable the account
 it runs with.

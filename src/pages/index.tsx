@@ -76,7 +76,7 @@ const DocsList: () => DocItem[] = () => [
     description: 'The cockpit is a web platform that allows you to manage easily the apps, users and databases that you need to work with the iCure SDK.',
     button: {
       title: 'Explore the Cockpit Docs',
-      link: '/cockpit/intro',
+      link: '/cockpit/introduction',
     },
   },
   {

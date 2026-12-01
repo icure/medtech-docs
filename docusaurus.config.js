@@ -89,6 +89,15 @@ async function createConfig() {
                             from: '/how-to/use-the-cardinal-mcp-server',
                             to: '/mcp-server',
                         },
+                        // Cited in the Cardinal General Terms and Conditions: keep them resolving.
+                        {
+                            from: '/sdks/intro',
+                            to: '/',
+                        },
+                        {
+                            from: '/cockpit/intro',
+                            to: '/cockpit/introduction',
+                        },
                     ],
                 },
             ],
