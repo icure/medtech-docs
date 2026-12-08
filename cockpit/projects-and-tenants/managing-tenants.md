@@ -40,7 +40,7 @@ tenant's **details** on the right.
 ### The tenant list
 
 Each tenant is a **card** showing its **name**, **storage** (size of data and attachments), **location**
-(cluster), and a **user breakdown** — Healthcare parties, Patients, Devices. The breakdown counts are
+(hosting region), and a **user breakdown** — Healthcare parties, Patients, Devices. The breakdown counts are
 clickable and open the tenant's **Users** tab pre-filtered to that type. The list **infinite-scrolls** in
 pages of 20, and a **Search by name** box (min. 3 characters) filters it. A project with no tenants shows
 an empty state with an **Add tenant** button.
@@ -53,10 +53,16 @@ registration processes, so a new tenant is usable right away. Its steps:
 
 | Step | What you decide |
 |------|-----------------|
-| **Tenant** | **Tenant name** and **Cluster** — the region hosting this tenant's database. The cluster defaults to the project's own; it can differ per tenant. |
+| **Tenant** | **Tenant name** and **Hosting region** — the region hosting this tenant's database (**European Union** or **Switzerland**). The hosting region defaults to the project's own; it can differ per tenant, and is set once, when the tenant is created. |
 | **Users** | the same questions as the project wizard's Users step — **End users of the application** (Patients, Healthcare professionals, Medical devices) and the data-sharing answers. The business model is **not** asked: it's the project's. See [Create Your First Project](/cockpit/create-your-first-project#3-users). |
 | **Organisation** *(when needed)* | the **Responsible organization** that holds the sharing key — asked when patients or devices are served, or when any sharing answer is *Yes*. |
 | **Ready to go** | the **Tenant group id**, **Tenant name**, the parent organization's **HCP ID** and keys, and one **process ID** per channel and user type — with **Download all as \*.json**. |
+
+:::info
+A project shown as **European Union (West-01)** lives in a retired hosting region (see
+[Hosting regions](/cockpit/project-overview-and-configuration#hosting-regions)). Its existing tenants stay
+where they are, but a new tenant defaults to **European Union**.
+:::
 
 **Skip and create an empty tenant** on the Users step creates the database only — no users, organisation
 or processes — and jumps to **Ready to go**. You can add everything later from the tenant's **Users** and

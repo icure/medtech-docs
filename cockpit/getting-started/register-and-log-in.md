@@ -24,7 +24,8 @@ space that holds everything you'll build. You become its sole
 [Environment-Access administrator](/cockpit/administrators-and-access-levels).
 
 1. On the [registration page](https://cockpit.icure.cloud/register), fill in the form — first name, last
-   name, email, company name, and cluster — and accept the terms; or skip the typing and click
+   name, email, company name, and **Hosting region** (required): **European Union** or **Switzerland**,
+   where your environment's data is hosted — and accept the terms; or skip the typing and click
    **Register with Google**.
 2. Click **Register**.
 3. We email you an invitation; click the verification link to activate your account, and you're in.

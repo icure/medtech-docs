@@ -49,6 +49,11 @@ Only while it has exactly **one** tenant. See [Managing Tenants](/cockpit/managi
 Yes — via **[Transfer ownership](/cockpit/transfer-ownership)**, using an operation token from the receiving environment. It's
 effectively one-way.
 
+**Where is my data hosted, and can I change it?**
+In the **hosting region** you pick — **European Union** or **Switzerland** — when you register, create a
+project, or add a tenant. It's set at creation; tenants of one project can live in different regions. See
+[Hosting regions](/cockpit/project-overview-and-configuration#hosting-regions).
+
 **Is data shared across tenants?**
 No. Tenants are isolated; sharing happens *within* a tenant via the parent organization. See
 [Multitenancy](/cockpit/multitenancy).

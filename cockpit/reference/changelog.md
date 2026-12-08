@@ -6,6 +6,12 @@ title: Changelog
 
 ## Recent changes
 
+- **Clusters are now Hosting regions** — every "Cluster" label reads **Hosting region**, and the choice is
+  **European Union** (the default) or **Switzerland**. The former *Europe-West-01* region is retired: it can
+  no longer be chosen, and projects and tenants already hosted there are shown as
+  **European Union (West-01)**. The hosting region is now **required** when you register, and the project
+  card shows it with the same details tooltip as the project overview. See
+  [Hosting regions](/cockpit/project-overview-and-configuration#hosting-regions).
 - **Free plan storage is a fixed 500 MB per project** of combined storage, shared by all users and tenants
   (no longer 50 MB per billable user); a tenant's chart shows its equal share of the quota. A **plan-limits
   banner** under the header warns when an environment is **over** a limit (Free: any cap or the quota;
