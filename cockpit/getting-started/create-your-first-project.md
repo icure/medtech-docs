@@ -33,15 +33,17 @@ A short introduction. Click **Create Solution** (start onboarding) to begin.
 
 ### 2. Project
 
-Name your project, give it a **Project ID**, and pick a **cluster**. The business model is chosen on the
+Name your project, give it a **Project ID**, and pick a **hosting region**. The business model is chosen on the
 next step.
 
 - The **Project ID** uses reverse-domain notation (e.g. `com.mycompany.myproject`). It keeps projects
   isolated: when a user can reach several databases, only those matching the Project ID are visible to
   your application.
-- The **cluster** is the region where your data is hosted; choose the one closest to your users.
+- The **hosting region** is where your data is hosted — **European Union** (the default) or
+  **Switzerland**; choose the one closest to your users. It is set when the project is created; a
+  [tenant](/cockpit/tenant) added later can live in the other region.
 
-![The Project step: the project name, the reverse-domain Project ID, and the cluster selector.](img/onboarding/project.png)
+![The Project step: the project name, the reverse-domain Project ID, and the hosting region selector.](img/onboarding/project.png)
 
 *Creates:* a new **[Project](/cockpit/project)** (a fresh iCure environment/group) and its first **database**. In Cockpit a
 database is called a **[Tenant](/cockpit/tenant)**. A project starts with a single database — that is, **one tenant** — so by

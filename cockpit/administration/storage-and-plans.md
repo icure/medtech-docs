@@ -15,7 +15,7 @@ Cockpit itself is free; what you pay for is **Cardinal**, the backend your proje
 Storage usage appears as charts against the project's allowance in three places:
 
 - the **project card** on the dashboard,
-- **Configuration → [Project overview](/cockpit/project-overview-and-configuration)** (with **Clusters**), and
+- **Configuration → [Project overview](/cockpit/project-overview-and-configuration)** (with **Hosting regions**), and
 - a tenant's **Overview** tab — on a paid plan sized from the project's business model and the tenant's
   own users, on the Free plan measured against the tenant's equal share of the project's fixed quota —
   see [Managing Tenants](/cockpit/managing-tenants).

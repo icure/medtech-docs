@@ -28,7 +28,7 @@ organization and shares one dataset.
 A multi-tenant project surfaces a **Tenants** page where each tenant is a self-contained unit — its own
 users, [authentication processes](/cockpit/authentication-processes), [custom properties](/cockpit/custom-properties), and [external JWT](/cockpit/external-jwt-configuration) config — that you create
 and manage individually. Use it when you serve **separate practices, clinics, or customers** that must stay
-isolated from one another. Each tenant can even live in a **different cluster**.
+isolated from one another. Each tenant can even live in a **different hosting region**.
 
 :::info
 All tenants of a project share the **same [Project ID](/cockpit/initialize-the-cardinal-sdk)** ([Application ID](/how-to/initialize-the-sdk/#application-id)). Your app connects with that
@@ -71,7 +71,7 @@ tenant (sharing via a parent organization), not in separate tenants.
 - **Start single-tenant** for a single organization with one shared dataset; it's simpler and has nothing
   hidden to manage.
 - **Go multi-tenant** when you onboard distinct customers/clinics that must be isolated, or when you need
-  per-customer data residency (different clusters per tenant).
+  per-customer data residency (different hosting regions per tenant).
 - **Decide early.** You can switch single → multi at any time, but **multi → single only works with one
   tenant** — plan the model before you create the second tenant.
 - **Place settings at the right scope.** Keep **Login** and generic processes at the **project** level and

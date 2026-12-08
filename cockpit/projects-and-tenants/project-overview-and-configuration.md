@@ -109,7 +109,8 @@ The storage section reports how much room the project uses against its allowance
   usage against the limit: a fixed 500 MB per project on the Free plan, or, on a paid plan, the allowance
   derived from the business model and the number of users it bills on. Hover a chart for the rate and the
   date of the figures.
-- **Clusters** — the region(s) where the project's data is hosted.
+- **Hosting regions** — the region(s) where the project's data is hosted; see
+  [Hosting regions](#hosting-regions) below.
 
 :::info
 **The counts and storage figures are refreshed every 24 hours** by the metrics service; a banner on the
@@ -117,6 +118,27 @@ overview tells you when they were last updated, so what you changed today is not
 [Metrics](/cockpit/metrics). The charts are the same for Environment-Access and Project-Access admins.
 **Most recent backup** / **Oldest backup** are reserved here but not yet shown. Storage usage counts
 against your [Cardinal plan](https://cardinalsdk.com/en/pricing/); see [Storage & Plans](/cockpit/storage-and-plans).
+:::
+
+### Hosting regions
+
+A **hosting region** is where a project's or tenant's database lives. You choose it when you register,
+when you create a project, and when you add a tenant:
+
+| Hosting region | Location | Notes |
+|----------------|----------|-------|
+| **European Union** | France | The default everywhere. |
+| **Switzerland** | Switzerland | |
+| **European Union (West-01)** | France | Retired — displayed for projects and tenants already hosted there, never offered for new ones. |
+
+The region is shown under **Hosting regions** here, on the **project card** of the dashboard and on a
+tenant's **Overview**; the info icon next to a name opens its details — **Hosting region**, **Id** (the
+server address) and **Location**. A tenant card shows the region name as its **location**. The project shows its
+own region; a tenant hosted elsewhere shows its own on the Tenants page.
+
+:::info
+The hosting region is set at creation: Cockpit has no action to move an existing project or tenant to
+another region. Data hosted on **European Union (West-01)** stays there and keeps working.
 :::
 
 ## Where to go next

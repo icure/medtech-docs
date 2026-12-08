@@ -39,12 +39,12 @@ Tenants page and lets the project hold more than one. See [Project](/cockpit/pro
 ## The Tenants page
 
 Open a multi-tenant project and go to **Tenants**. Each tenant appears as a card showing its **name**, its
-**storage** (size of data and attachments), its **location** (cluster), and a **user breakdown** —
+**storage** (size of data and attachments), its **location** (hosting region), and a **user breakdown** —
 Healthcare parties, Patients, and Devices counts.
 
 ### Adding a tenant
 
-Click **Add** to open the **Create a tenant** wizard: **Tenant** (name and cluster — the region where this
+Click **Add** to open the **Create a tenant** wizard: **Tenant** (name and hosting region — the region where this
 tenant's database is hosted, defaulting to the project's), **Users** (which end-user types it serves and
 how they share data), **Organisation** when sharing needs one, and **Ready to go**. It provisions a
 brand-new **database** under the project, inheriting the project's Project ID, plus the parent organisation

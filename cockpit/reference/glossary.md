@@ -14,6 +14,7 @@ the Cardinal documentation — **[Cockpit Glossary](/cockpit/glossary)**.
 | **Environment** | Your private space, bound to your email, created on registration; holds all your projects. In the SDK, a top-level Group. See [Environment](/cockpit/environment). |
 | **Project** | One application/solution and its database (formerly "Solution"). In the SDK, an *app* Group. See [Project](/cockpit/project). |
 | **Tenant** | An isolated **database** inside a project; multi-tenant projects hold several. In the SDK, a *database* Group. See [Tenant](/cockpit/tenant). |
+| **Hosting region** | Where a project's or tenant's database is hosted — **European Union** or **Switzerland** (formerly "Cluster"). See [Hosting regions](/cockpit/project-overview-and-configuration#hosting-regions). |
 | **User** | The **login/account** entity; linked to a data owner via `healthcarePartyId` / `patientId` / `deviceId`. See [User](/cockpit/user). |
 | **Data owner** | An entity that holds encryption keys and owns encrypted data — an HCP, patient, device, or organization. |
 | **HCP** | A healthcare professional. In the SDK, a `HealthcareParty`. See [HCP · Patient · Device](/cockpit/hcp-patient-device). |
