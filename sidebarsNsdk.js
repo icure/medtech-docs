@@ -18,7 +18,6 @@ const sidebars = {
     'whats-new',
     'migration',
     'mcp-server',
-    'cardinal-dxm',
     'acceptable-use',
     {
       type: 'category',

@@ -1,6 +1,7 @@
 ---
-slug: /cardinal-dxm
-title: Cardinal DXM
+slug: /introduction
+sidebar_position: 1
+title: Introduction
 description: Cardinal DXM brings interoperability to your backend out of the box, with FHIR, OMOP, SNOMED CT and IHE standards built in to connect healthcare systems worldwide.
 ---
 
