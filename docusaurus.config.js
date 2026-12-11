@@ -184,11 +184,16 @@ async function createConfig() {
                         //     docsPluginId: 'medtech',
                         // },
                         {
-                            type: 'doc',
-                            docId: 'intro',
+                            to: '/',
+                            // Every SDK doc except the Cardinal DXM page, which has its own navbar item.
+                            activeBaseRegex: '^/(?!cardinal-dxm|cockpit|pages)',
                             position: 'right',
                             label: 'CardinalSDK 🚧',
-                            docsPluginId: 'sdk',
+                        },
+                        {
+                            to: '/cardinal-dxm',
+                            position: 'right',
+                            label: 'Cardinal DXM',
                         },
                         {
                             type: 'doc',
