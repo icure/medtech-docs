@@ -53,6 +53,35 @@ async function createConfig() {
             [
                 'content-docs',
                 {
+                    id: 'dxm',
+                    path: './dxm',
+                    routeBasePath: 'dxm',
+                    sidebarPath: require.resolve('./sidebarsDxm.js'),
+                    editUrl:
+                        `https://github.com/${GITHUB_USERNAME}/medtech-docs/edit/main/`,
+                    remarkPlugins: [
+                        [remarkKroki, krokiConfig]
+                    ],
+                    admonitions: true,
+                },
+            ],
+            // /dxm has no page of its own: send it to the first page of the Cardinal DXM docs.
+            // Done with a route rather than plugin-client-redirects so that it also works with `yarn start`.
+            function dxmRootRedirect() {
+                return {
+                    name: 'dxm-root-redirect',
+                    async contentLoaded({actions}) {
+                        actions.addRoute({
+                            path: '/dxm',
+                            exact: true,
+                            component: '@site/src/components/DxmRedirect/index.tsx',
+                        })
+                    },
+                }
+            },
+            [
+                'content-docs',
+                {
                     id: 'sdk',
                     path: './sdk',
                     routeBasePath: '/',
@@ -189,6 +218,13 @@ async function createConfig() {
                             position: 'right',
                             label: 'CardinalSDK 🚧',
                             docsPluginId: 'sdk',
+                        },
+                        {
+                            type: 'doc',
+                            docId: 'introduction',
+                            position: 'right',
+                            label: 'Cardinal DXM',
+                            docsPluginId: 'dxm',
                         },
                         {
                             type: 'doc',
