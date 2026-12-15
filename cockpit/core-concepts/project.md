@@ -78,7 +78,7 @@ deployment model:
 1. **Project overview** — the project's name, both [identifiers](#a-projects-two-identifiers), its
    **Business model** (what the project is invoiced on), its **Deployment model** and tenant count, a
    per-type **user breakdown** whose badges open the matching user list, and **storage** usage against the
-   allowance (structured and file storage, clusters).
+   allowance (structured and file storage, hosting regions).
 2. **Processes** — the project's **[authentication processes](/cockpit/authentication-processes)** (the email/SMS one-time-code flows your
    end users register and log in with). Each has a **Process ID** your app references. Read-only with
    Project Access.

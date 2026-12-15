@@ -25,7 +25,7 @@ Each row reports:
 | **Number of HCPs** | healthcare parties (HCPs and organizations) |
 | **Number of patients** | patients |
 | **Number of devices** | devices |
-| **Data residence** | the cluster(s) the data lives in |
+| **Data residence** | the hosting region(s) the data lives in |
 | **Data volume** | total stored data, human-readable |
 
 In **By projects**, a **Total** row aggregates every project. **By timeframe** has no Total row and

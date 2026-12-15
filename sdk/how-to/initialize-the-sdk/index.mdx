@@ -14,6 +14,11 @@ The `CardinalSdk` interface is the access point to all the features of Cardinal.
 The initialization of the SDK requires that you provide some mandatory parameters such as the user authentication
 details, and some optional additional configurations that you can provide through the `SdkOptions` parameter.
 
+:::note
+Initialize the SDK with users of a database you own, or of a database whose owner authorized you. The account someone
+uses in a medical application built on Cardinal belongs to the vendor's database: see [Acceptable use](/acceptable-use).
+:::
+
 <LanguageTabs>
 
 <TabItem value = "kotlin">
@@ -149,6 +154,8 @@ which will be used to authenticate the user for the future requests.
 You don't need to worry about managing the login and JWTs of the user, you only need to provide the authentication method
 for the api initialization.
 The SDK will automatically manage the JWT and refresh them as needed.
+If you need the bearer token outside the SDK (e.g. to authenticate against your own backend), see
+[Bearer tokens and JWKS validation](/how-to/bearer-token-and-jwks).
 
 :::
 

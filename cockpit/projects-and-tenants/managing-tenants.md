@@ -40,7 +40,7 @@ tenant's **details** on the right.
 ### The tenant list
 
 Each tenant is a **card** showing its **name**, **storage** (size of data and attachments), **location**
-(cluster), and a **user breakdown** — Healthcare parties, Patients, Devices. The breakdown counts are
+(hosting region), and a **user breakdown** — Healthcare parties, Patients, Devices. The breakdown counts are
 clickable and open the tenant's **Users** tab pre-filtered to that type. The list **infinite-scrolls** in
 pages of 20, and a **Search by name** box (min. 3 characters) filters it. A project with no tenants shows
 an empty state with an **Add tenant** button.
@@ -53,10 +53,16 @@ registration processes, so a new tenant is usable right away. Its steps:
 
 | Step | What you decide |
 |------|-----------------|
-| **Tenant** | **Tenant name** and **Cluster** — the region hosting this tenant's database. The cluster defaults to the project's own; it can differ per tenant. |
+| **Tenant** | **Tenant name** and **Hosting region** — the region hosting this tenant's database (**European Union** or **Switzerland**). The hosting region defaults to the project's own; it can differ per tenant, and is set once, when the tenant is created. |
 | **Users** | the same questions as the project wizard's Users step — **End users of the application** (Patients, Healthcare professionals, Medical devices) and the data-sharing answers. The business model is **not** asked: it's the project's. See [Create Your First Project](/cockpit/create-your-first-project#3-users). |
 | **Organisation** *(when needed)* | the **Responsible organization** that holds the sharing key — asked when patients or devices are served, or when any sharing answer is *Yes*. |
 | **Ready to go** | the **Tenant group id**, **Tenant name**, the parent organization's **HCP ID** and keys, and one **process ID** per channel and user type — with **Download all as \*.json**. |
+
+:::info
+A project shown as **European Union (West-01)** lives in a retired hosting region (see
+[Hosting regions](/cockpit/project-overview-and-configuration#hosting-regions)). Its existing tenants stay
+where they are, but a new tenant defaults to **European Union**.
+:::
 
 **Skip and create an empty tenant** on the Users step creates the database only — no users, organisation
 or processes — and jumps to **Ready to go**. You can add everything later from the tenant's **Users** and
@@ -116,7 +122,10 @@ Selecting a tenant opens it in its own tabs, each scoped to that tenant alone:
 The **Overview** tab carries the editable **Tenant Name**, the **Tenant group ID**, the inherited
 **Project ID (set up by you)**, the project's **Business model** (read-only here), the **User breakdown**
 — whose badges open the tenant's **Users** tab filtered to that type — and the **Structured storage** /
-**File storage** charts sized from the project's business model and this tenant's own user count. The
+**File storage** charts sized from the project's business model and this tenant's own user count (on the
+Free plan, a single **Combined storage** chart measured against this tenant's equal share of the project's
+fixed 500 MB quota — remove unused tenants, or contact iCure for a personalised offer, to get more per
+tenant). The
 figures come from the metrics service and are refreshed every 24 hours; the tab says when they were last
 updated. (An **Inspect tenant Group JSON** button shows the raw Group object.) See
 [Storage & Plans](/cockpit/storage-and-plans).
