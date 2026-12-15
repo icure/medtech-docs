@@ -117,6 +117,7 @@ Selecting a tenant opens it in its own tabs, each scoped to that tenant alone:
 | **Processes** | the tenant's [authentication processes](/cockpit/authentication-processes) (all process types available; read-only with Project Access) — see [Authentication Processes (setup)](/cockpit/authentication-processes-setup) |
 | **Custom properties** | properties scoped to this tenant — see [Custom Properties](/cockpit/custom-properties) |
 | **External JWT** | the tenant's external-JWT configuration — see [External JWT Configuration](/cockpit/external-jwt-configuration) |
+| **Filters schemas** | the schema versions indexed and enabled on this tenant — **nightly Cockpits only**, see [Filters Schemas & Custom Filters](/cockpit/filters-schemas-and-custom-filters#on-a-tenant) |
 | **Danger zone** | **Update indexes** and **Delete this tenant** (below) |
 
 The **Overview** tab carries the editable **Tenant Name**, the **Tenant group ID**, the inherited
