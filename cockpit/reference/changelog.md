@@ -6,7 +6,7 @@ title: Changelog
 
 ## Recent changes
 
-- **Schema page (nightly only)** — a project's **Schema** page holds its filters schema **Versions**
+- **Filters schema page (nightly only)** — a project's **Filters schema** page holds its schema **Versions**
   (draft, commit, indexation per tenant, slots) and its **Custom filters**, which are validated before they
   can be saved and can be picked in a schema version. Available only on
   [cockpit.icure.dev](https://cockpit.icure.dev/) and [staging.icure.dev](https://staging.icure.dev/), not
