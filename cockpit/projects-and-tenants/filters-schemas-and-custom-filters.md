@@ -12,13 +12,13 @@ Cardinal builds only the **database views** those filters need. A project keeps 
 there. A **custom filter** is a filter you define yourself — a key made of the fields of an entity — that a
 schema version can then include alongside the standard ones.
 
-Both live on the project's **Schema** page.
+Both live on the project's **Filters schema** page.
 
 :::caution
 Filters schemas and custom filters work **only on the nightly Cockpits**:
 [https://cockpit.icure.dev/](https://cockpit.icure.dev/) and
 [https://staging.icure.dev/](https://staging.icure.dev/). On the production Cockpit
-(`cockpit.icure.cloud`) both tabs of the **Schema** page are empty and a tenant has no **Filters schemas**
+(`cockpit.icure.cloud`) both tabs of the **Filters schema** page are empty and a tenant has no **Filters schemas**
 tab.
 :::
 
@@ -30,7 +30,7 @@ available on [https://cockpit.icure.cloud/](https://cockpit.icure.cloud/).
 
 ## Where to find them
 
-Open a project and select **Schema** in the header (`/schema/<id>`). The page has two tabs:
+Open a project and select **Filters schema** in the header (`/schema/<id>`). The page has two tabs:
 
 | Tab | What it's for |
 |-----|---------------|
@@ -57,8 +57,8 @@ so); you can still browse the versions and the custom filters. See
 
 | Step | Where | What happens |
 |------|-------|--------------|
-| **Draft** | Schema → Versions | the selection can still be edited |
-| **Committed** | Schema → Versions | the version is locked and becomes available for indexation |
+| **Draft** | Filters schema → Versions | the selection can still be edited |
+| **Committed** | Filters schema → Versions | the version is locked and becomes available for indexation |
 | **Indexed** | per tenant | the views of the version are built on the tenant, in the background |
 | **Enabled** | per tenant | the tenant's filters use the indexed views |
 
@@ -152,7 +152,7 @@ shows its **Indexation tasks** per entity.
 | **Schedule cleanup** | the version is indexed and disabled on the tenant |
 
 Versions that would need a free project slot before they can be indexed are folded under **Show other
-versions**, with a link back to the project's Schema page to release one.
+versions**, with a link back to the project's **Filters schema** page to release one.
 
 ## Custom filters
 
