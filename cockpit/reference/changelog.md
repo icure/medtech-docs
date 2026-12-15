@@ -6,6 +6,9 @@ title: Changelog
 
 ## Recent changes
 
+- **Your own authentication tokens** — a new **Auth tokens** tab in **Manage Account** lists the tokens that
+  log in as you, lets you generate new ones and revoke any of them, and marks the **Auto-login** token of
+  the browser you are using. See [Manage Account](/cockpit/manage-account#auth-tokens).
 - **Clusters are now Hosting regions** — every "Cluster" label reads **Hosting region**, and the choice is
   **European Union** (the default) or **Switzerland**. The former *Europe-West-01* region is retired: it can
   no longer be chosen, and projects and tenants already hosted there are shown as
