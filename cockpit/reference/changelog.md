@@ -6,6 +6,11 @@ title: Changelog
 
 ## Recent changes
 
+- **Schema page (nightly only)** — a project's **Schema** page holds its filters schema **Versions**
+  (draft, commit, indexation per tenant, slots) and its **Custom filters**, which are validated before they
+  can be saved and can be picked in a schema version. Available only on
+  [cockpit.icure.dev](https://cockpit.icure.dev/) and [staging.icure.dev](https://staging.icure.dev/), not
+  on the production Cockpit. See [Filters Schemas & Custom Filters](/cockpit/filters-schemas-and-custom-filters).
 - **Clusters are now Hosting regions** — every "Cluster" label reads **Hosting region**, and the choice is
   **European Union** (the default) or **Switzerland**. The former *Europe-West-01* region is retired: it can
   no longer be chosen, and projects and tenants already hosted there are shown as

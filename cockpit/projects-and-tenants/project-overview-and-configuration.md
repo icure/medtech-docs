@@ -31,6 +31,11 @@ The Configuration page has six tabs:
 | **Danger zone** | deployment-model switch, transfer ownership, delete — see [Danger Zone](/cockpit/danger-zone) |
 
 :::info
+On the nightly Cockpits the header also has a **Schema** page, next to **Configuration**: the project's
+filters schemas and custom filters. See [Filters Schemas & Custom Filters](/cockpit/filters-schemas-and-custom-filters).
+:::
+
+:::info
 The exact tabs depend on the deployment model and your [access level](/cockpit/administrators-and-access-levels). A Project-Access admin sees
 Processes **read-only**, and some Danger zone actions are Environment-Access only.
 :::
@@ -147,6 +152,7 @@ another region. Data hosted on **European Union (West-01)** stays there and keep
 - **[Roles & Permissions](/cockpit/roles-and-permissions)**, **[Custom Properties](/cockpit/custom-properties)**, **[External JWT Configuration](/cockpit/external-jwt-configuration)**,
   **[Authentication Processes (setup)](/cockpit/authentication-processes-setup)** — the other Configuration tabs.
 - **[Danger Zone](/cockpit/danger-zone)** — transfer ownership or delete the project.
+- **[Filters Schemas & Custom Filters](/cockpit/filters-schemas-and-custom-filters)** — the project's **Schema** page (nightly Cockpits only).
 - **[Initialize the Cardinal SDK](/cockpit/initialize-the-cardinal-sdk)** — where the Project ID and other values plug into your app.
 
 > **Cardinal SDK reference:** a project is a [`Group`](/how-to/manage-a-multi-group-environment) in the Cardinal SDK; its Project ID is the [Application ID](/how-to/initialize-the-sdk/#application-id) (`projectId` in `SdkOptions`).
