@@ -35,9 +35,9 @@ am I allowed to do right now," especially if your email has access to more than 
 
 ## Adding administrators
 
-You manage a project's administrators from its **Administrators** page. Click **Add** and provide the
+You manage a project's administrators from the **Administrators** tab of its **Configuration** page. Click **Add** and provide the
 new admin's **Name**, **Email**, and optionally a **Mobile phone** — there's no access-level picker, because
-an administrator added from a project's page gets **Project Access scoped to that project**. Administrators
+an administrator added from a project gets **Project Access scoped to that project**. Administrators
 are always added one at a time — the spreadsheet import is for end users only.
 
 :::caution
