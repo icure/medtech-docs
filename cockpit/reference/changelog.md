@@ -6,6 +6,10 @@ title: Changelog
 
 ## Recent changes
 
+- **Administrators moved into Configuration** — a project's administrators are now the **Administrators**
+  tab of its **Configuration** page, second after **Project overview**; the header no longer has an
+  **Administrators** entry. Existing links to the former page open the tab. See
+  [Administrators](/cockpit/administrators).
 - **Schema page (nightly only)** — a project's **Schema** page holds its filters schema **Versions**
   (draft, commit, indexation per tenant, slots) and its **Custom filters**, which are validated before they
   can be saved and can be picked in a schema version. Available only on

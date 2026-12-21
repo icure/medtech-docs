@@ -69,27 +69,28 @@ deployment model:
 - **Configuration** — the project's settings (see the tabs below); always present.
 - **Users** *(single-tenant)* — the HCPs, patients, devices, and organizations of the project.
 - **Tenants** *(multi-tenant)* — the project's tenants; users live inside each tenant instead.
-- **Administrators** — the admins who manage this project, with their [access level](/cockpit/administrators-and-access-levels).
 
 ### The Configuration page
 
-`Configuration` has six tabs:
+`Configuration` has seven tabs:
 
 1. **Project overview** — the project's name, both [identifiers](#a-projects-two-identifiers), its
    **Business model** (what the project is invoiced on), its **Deployment model** and tenant count, a
    per-type **user breakdown** whose badges open the matching user list, and **storage** usage against the
    allowance (structured and file storage, hosting regions).
-2. **Processes** — the project's **[authentication processes](/cockpit/authentication-processes)** (the email/SMS one-time-code flows your
+2. **Administrators** — the admins who manage this project, with their
+   [access level](/cockpit/administrators-and-access-levels). See [Administrators](/cockpit/administrators).
+3. **Processes** — the project's **[authentication processes](/cockpit/authentication-processes)** (the email/SMS one-time-code flows your
    end users register and log in with). Each has a **Process ID** your app references. Read-only with
    Project Access.
-3. **Roles** — the roles assigned to the **users** inside the project, and the permissions attached to each
+4. **Roles** — the roles assigned to the **users** inside the project, and the permissions attached to each
    role. Every user type comes with a **default set of roles**; from here you can adjust that default list
    or create a new role with a different set of permissions.
-4. **External JWT** — external JWT configuration for the project.
-5. **Custom properties** — custom key/value properties on the project.
-6. **Danger zone** — the irreversible / structural actions (below).
+5. **External JWT** — external JWT configuration for the project.
+6. **Custom properties** — custom key/value properties on the project.
+7. **Danger zone** — the irreversible / structural actions (below).
 
-<!-- TODO(screenshot): configuration/project-overview — the Configuration page with its six tabs and the
+<!-- TODO(screenshot): configuration/project-overview — the Configuration page with its seven tabs and the
      Project overview tab showing both project identifiers and the deployment model. -->
 
 ### The Danger zone

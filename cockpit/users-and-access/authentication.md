@@ -49,7 +49,7 @@ one-time code sent to your email (or your 2FA / password) before the action proc
 ## Authentication tokens (programmatic access)
 
 Beyond interactive login, a [user](/cockpit/user) or administrator can hold **authentication tokens** for
-**programmatic / API** access — found in the expanded row on the **Users** (or **Administrators**) page, and,
+**programmatic / API** access — found in the expanded row on the **Users** page (or in the **Administrators** tab of **Configuration**), and,
 for **your own** account, in the **Auth tokens** tab of [Manage Account](/cockpit/manage-account#auth-tokens).
 **Generate authentication token** takes a **Token name** and an **Expiration date and time**.
 

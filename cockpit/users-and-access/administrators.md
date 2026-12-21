@@ -10,17 +10,24 @@ title: Administrators
 serves. This page is the practical how-to for adding and managing them; for the access-level model
 (**Environment Access** vs **Project Access**) see [Administrators & Access Levels](/cockpit/administrators-and-access-levels).
 
-## The Administrators page
+## The Administrators tab
 
-Open a project's **Administrators** page to see its admins. The table lists each one's **Name**, **Email**,
-**Phone number**, and **Account Status**.
+A project's admins are listed in the **Administrators** tab of its **Configuration** page — the second
+tab, right after **Project overview**. The table lists each one's **Name**, **Email**, **Phone number**, and
+**Account Status**, and the search box above it finds an admin by name, phone number or email address.
 
-<!-- TODO(screenshot): administrators — the Administrators table with the Add button. -->
+:::info
+Administrators used to have a page of their own in the header. Links to that page still work: they open
+the **Administrators** tab.
+:::
+
+<!-- TODO(screenshot): configuration/administrators — the Administrators tab of the Configuration page,
+     with the search box, the Add button and the table. -->
 
 ## Adding an administrator
 
 **Add** opens a form with **Name**, **Email**, and an optional **Mobile phone** — there's no access-level
-picker, because an admin added from a project's page gets **Project Access scoped to that project**.
+picker, because an admin added from a project gets **Project Access scoped to that project**.
 Administrators are always added one at a time; the spreadsheet [Bulk Import](/cockpit/bulk-import) flow is
 for end users only.
 
