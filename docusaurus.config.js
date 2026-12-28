@@ -65,6 +65,21 @@ async function createConfig() {
                     admonitions: true,
                 },
             ],
+            [
+                'content-docs',
+                {
+                    id: 'fhc',
+                    path: './fhc',
+                    routeBasePath: 'fhc',
+                    sidebarPath: require.resolve('./sidebarsFhc.js'),
+                    editUrl:
+                        `https://github.com/${GITHUB_USERNAME}/medtech-docs/edit/main/`,
+                    remarkPlugins: [
+                        [remarkKroki, krokiConfig]
+                    ],
+                    admonitions: true,
+                },
+            ],
             // /dxm has no page of its own: send it to the first page of the Cardinal DXM docs.
             // Done with a route rather than plugin-client-redirects so that it also works with `yarn start`.
             function dxmRootRedirect() {
@@ -225,6 +240,13 @@ async function createConfig() {
                             position: 'right',
                             label: 'Cardinal DXM',
                             docsPluginId: 'dxm',
+                        },
+                        {
+                            type: 'doc',
+                            docId: 'introduction',
+                            position: 'right',
+                            label: 'Freehealth Connector',
+                            docsPluginId: 'fhc',
                         },
                         {
                             type: 'doc',
