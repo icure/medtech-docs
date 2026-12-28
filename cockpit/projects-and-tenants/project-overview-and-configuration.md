@@ -32,8 +32,9 @@ The Configuration page has seven tabs:
 | **Danger zone** | deployment-model switch, transfer ownership, delete — see [Danger Zone](/cockpit/danger-zone) |
 
 :::info
-On the nightly Cockpits the header also has a **Filters schema** page, next to **Configuration**: the project's
-filters schemas and custom filters. See [Filters Schemas & Custom Filters](/cockpit/filters-schemas-and-custom-filters).
+The header also has a **Filters schema** page, next to **Configuration**: the project's filters schemas and
+custom filters. It is an experimental feature available only on nightly. See
+[Filters Schemas & Custom Filters](/cockpit/filters-schemas-and-custom-filters).
 :::
 
 :::info
@@ -153,7 +154,7 @@ another region. Data hosted on **European Union (West-01)** stays there and keep
 - **[Roles & Permissions](/cockpit/roles-and-permissions)**, **[Custom Properties](/cockpit/custom-properties)**, **[External JWT Configuration](/cockpit/external-jwt-configuration)**,
   **[Authentication Processes (setup)](/cockpit/authentication-processes-setup)** — the other Configuration tabs.
 - **[Danger Zone](/cockpit/danger-zone)** — transfer ownership or delete the project.
-- **[Filters Schemas & Custom Filters](/cockpit/filters-schemas-and-custom-filters)** — the project's **Filters schema** page (nightly Cockpits only).
+- **[Filters Schemas & Custom Filters](/cockpit/filters-schemas-and-custom-filters)** — the project's **Filters schema** page (experimental, available only on nightly).
 - **[Initialize the Cardinal SDK](/cockpit/initialize-the-cardinal-sdk)** — where the Project ID and other values plug into your app.
 - **[Connect an AI Agent (MCP)](/cockpit/connect-an-ai-agent)** — give an AI assistant a user, a token and the values to log in to this project.
 

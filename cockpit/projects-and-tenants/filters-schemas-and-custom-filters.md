@@ -15,11 +15,13 @@ schema version can then include alongside the standard ones.
 Both live on the project's **Filters schema** page.
 
 :::caution
-Filters schemas and custom filters work **only on the nightly Cockpits**:
-[https://cockpit.icure.dev/](https://cockpit.icure.dev/) and
-[https://staging.icure.dev/](https://staging.icure.dev/). On the production Cockpit
-(`cockpit.icure.cloud`) both tabs of the **Filters schema** page are empty and a tenant has no **Filters schemas**
-tab.
+Filters schemas and custom filters are an **experimental feature available only on nightly**. They may be
+unstable, change, or be removed without notice.
+
+**Nightly** is a deployment of the Cardinal backend: the one that carries the features still in progress. The
+Cockpits that work with it are [https://cockpit.icure.dev/](https://cockpit.icure.dev/) and
+[https://staging.icure.dev/](https://staging.icure.dev/). On the production Cockpit (`cockpit.icure.cloud`)
+both tabs of the **Filters schema** page are empty and a tenant has no **Filters schemas** tab.
 :::
 
 :::caution

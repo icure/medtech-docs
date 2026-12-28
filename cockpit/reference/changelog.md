@@ -6,11 +6,12 @@ title: Changelog
 
 ## Recent changes
 
-- **Filters schema page (nightly only)** — a project's **Filters schema** page holds its schema **Versions**
-  (draft, commit, indexation per tenant, slots) and its **Custom filters**, which are validated before they
-  can be saved and can be picked in a schema version. Available only on
-  [cockpit.icure.dev](https://cockpit.icure.dev/) and [staging.icure.dev](https://staging.icure.dev/), not
-  on the production Cockpit. See [Filters Schemas & Custom Filters](/cockpit/filters-schemas-and-custom-filters).
+- **Filters schema page (experimental, nightly only)** — a project's **Filters schema** page holds its schema
+  **Versions** (draft, commit, indexation per tenant, slots) and its **Custom filters**, which are validated
+  before they can be saved and can be picked in a schema version. An experimental feature available only on
+  nightly, through [cockpit.icure.dev](https://cockpit.icure.dev/) and
+  [staging.icure.dev](https://staging.icure.dev/), not on the production Cockpit. It may be unstable, change,
+  or be removed without notice. See [Filters Schemas & Custom Filters](/cockpit/filters-schemas-and-custom-filters).
 - **Your own authentication tokens** — a new **Auth tokens** tab in **Manage Account** lists the tokens that
   log in as you, lets you generate new ones and revoke any of them, and marks the **Auto-login** token of
   the browser you are using. See [Manage Account](/cockpit/manage-account#auth-tokens).
