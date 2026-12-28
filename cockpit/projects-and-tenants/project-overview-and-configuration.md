@@ -19,11 +19,12 @@ Configuration page (`/configuration/<id>`), which lands on the **Project overvie
 
 ## The Configuration tabs
 
-The Configuration page has seven tabs:
+The Configuration page has eight tabs:
 
 | Tab | What it's for |
 |-----|---------------|
 | **Project overview** | the project's name, identifiers, business model, deployment model, user breakdown, and storage (below) |
+| **Administrators** | the admins who manage this project: add, edit, disable or delete them — see [Administrators](/cockpit/administrators) |
 | **AI agent** | the MCP server entry, an agent user and token, and the `cardinal_init` values — see [Connect an AI Agent (MCP)](/cockpit/connect-an-ai-agent) |
 | **Processes** | the project's [authentication processes](/cockpit/authentication-processes) — see [Authentication Processes (setup)](/cockpit/authentication-processes-setup) |
 | **Roles** | the roles assigned to the project's users — see [Roles & Permissions](/cockpit/roles-and-permissions) |
