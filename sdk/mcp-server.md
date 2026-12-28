@@ -11,12 +11,21 @@ server once, and Claude, Codex, Cursor, GitHub Copilot or an agent you build you
 
 - search and read the Cardinal SDK documentation (APIs, models, filters, tutorials and how-to guides), with no
   account needed;
-- call the TypeScript SDK against a Cardinal backend on your behalf, after you log in with `cardinal_init`.
+- call the TypeScript SDK against a Cardinal backend on your behalf, after you log in with `cardinal_init` as a
+  user you [create for the agent in Cockpit](/cockpit/connect-an-ai-agent).
 
 The server runs locally, on your machine, and talks to the assistant over stdio. It is published on
 [npm](https://www.npmjs.com/package/@icure/cardinal-mcp-server) and its source lives in the
 [`cardinal-mcp-server`](https://github.com/icure/cardinal-sdk/tree/main/cardinal-mcp-server) folder of the SDK
 repository.
+
+:::tip Setting up from Cockpit
+
+If your project lives in Cockpit, start from its **AI agent** tab: it gives you the server entry for your client, a
+dedicated agent user with its token, and the `cardinal_init` values, ready to paste. The steps are described in
+[Connect an AI Agent (MCP)](/cockpit/connect-an-ai-agent).
+
+:::
 
 ## Why use it
 
@@ -217,7 +226,7 @@ An agent that only answers questions about the SDK does not need the operational
 | Tool | Needs `cardinal_init` | Purpose |
 | --- | --- | --- |
 | `search_documentation` | no | Full-text search over the API, model, filter, tutorial and guide documentation |
-| `cardinal_init` | – | Logs in to a Cardinal backend and keeps the SDK instance for the rest of the session |
+| `cardinal_init` | – | Logs in to a Cardinal backend and keeps the SDK instance for the rest of the session. Cockpit lists its arguments: see [Connect an AI Agent (MCP)](/cockpit/connect-an-ai-agent) |
 | `cardinal_admin` | yes | Group, User, Role, Permission, System, Auth and Filter APIs |
 | `cardinal_data_owner` | yes | HealthcareParty, Patient and Device APIs, with a `flavour` of `decrypted`, `encrypted` or `tryAndRecover` |
 | `cardinal_crypto` | yes | Crypto, Recovery, ShamirKeysManager, DataOwner and CardinalMaintenanceTask APIs |
