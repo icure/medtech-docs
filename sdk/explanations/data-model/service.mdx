@@ -39,6 +39,10 @@ Stores the data of the Service as a [Content](/explanations/data-model/content).
 [ISO language code](https://en.wikipedia.org/wiki/List_of_ISO_639_language_codes), to provide localized information if
 needed.
 
+### endOfLife
+The timestamp (unix epoch in milliseconds) of the soft deletion of the Service. See
+[Deleting a Service](#deleting-a-service) for the correct way to set it.
+
 ### index
 A numerical index that is used to sort the Services in the parent entity.
 
@@ -60,3 +64,21 @@ entities, such as health elements or healthcare approaches.
 ### valueDate
 If the Service was opened and closed on the same date, this field can be used instead of `openingDate` and `closingDate`.
 It is encoded as a [FuzzyDateTime](/explanations/data-model/#fuzzydatetime).
+
+## Deleting a Service
+
+A Service can appear, with the same id, in several Contacts: each occurrence is a version of the Service, and the latest
+version is the one that was modified, created or ended last.
+
+To delete a Service, add a new version of it in a new Contact. This version must be only a stub:
+
+- it has the `id` of the Service and its `endOfLife`;
+- it has **no tags and no codes** that a filter could match, and no content.
+
+The Service filters on tags and codes do not look at `endOfLife`: they find a Service through any version that has
+the requested tag or code. A deleted version that keeps its tags or codes is therefore still returned when matching
+Services.
+
+A stub is never matched. Because it is also the latest version of the Service, the filters that keep only the latest
+version of each Service never return a Service deleted this way. The filters that return any version still find the
+older versions of the Service.

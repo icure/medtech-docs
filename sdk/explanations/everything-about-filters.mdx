@@ -332,6 +332,14 @@ Each of them also comes in `ForDataOwner` and `ForDataOwnerInGroup` variants, wh
 therefore be used with `CardinalBaseApis`, except for the `byPatients...` ones (they need to extract the secret ids of the
 patients). These filters are not available in the Dart SDK.
 
+:::note
+
+The filters on the codes and tags of Services do not look at `Service.endOfLife`. For a deleted Service not to be
+returned, delete it [by adding a stub version](/explanations/data-model/service#deleting-a-service) that has no tags
+and no codes.
+
+:::
+
 For example, to get all the systolic and diastolic blood pressure measurements of a patient recorded in 2025:
 
 <LanguageTabs>
