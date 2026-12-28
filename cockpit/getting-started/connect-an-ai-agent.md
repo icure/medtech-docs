@@ -28,15 +28,18 @@ before step 2 to read the values, and what you typed in one step is kept while y
 
 ## 1. Add the MCP server to your client
 
-The server entry is the same for every project: **it never holds credentials**. Pick your **MCP client** and
-copy the snippet:
+The server runs on your own machine and needs Node.js — check the
+[requirements](/mcp-server#requirements) first. Its entry is the same for every project: **it never holds
+credentials**. Pick your **MCP client** and copy the snippet:
 
 | Client | What you copy |
 |--------|---------------|
-| **Claude Code** | the `claude mcp add cardinal -- npx -y @icure/cardinal-mcp-server` command |
-| **Other clients (.mcp.json)** | the `mcpServers` entry, for any client that reads that format |
+| **Claude Code** | the `claude mcp add cardinal -- npx -y @icure/cardinal-mcp-server` command — see [Claude Code](/mcp-server#claude-code) for the scopes |
+| **Other clients (.mcp.json)** | the `mcpServers` entry, for any client that reads that format — [Claude Desktop](/mcp-server#claude-desktop) among them |
 
-Codex, Cursor, VS Code and agents you build yourself are covered on the [MCP Server](/mcp-server) page.
+The [MCP Server](/mcp-server) page has the setup of every other client:
+[Codex](/mcp-server#connect-codex), [Cursor, VS Code and the others](/mcp-server#connect-other-agents), and
+[agents you build yourself](/mcp-server#agents-you-build).
 
 ## 2. Create the agent user and token
 
@@ -91,6 +94,10 @@ Below them, the ready-to-paste block comes in two **formats**: the **cardinal_in
 **Prompt for the agent** — a sentence you paste into the conversation. Until step 2 is done they carry
 `<username>` and `<token>` placeholders.
 
+Once logged in, the agent can call the SDK on your project:
+[What the assistant gets](/mcp-server#what-the-assistant-gets) lists the tools `cardinal_init` unlocks, and
+[Using it](/mcp-server#using-it) shows what to ask for.
+
 ### Choosing the backend
 
 - **Production (recommended)** — `https://api.icure.cloud`, the stable backend.
@@ -135,8 +142,10 @@ needs you. Log in yourself, or give the agent the code when it asks.
 
 ## Where to go next
 
-- **[MCP Server](/mcp-server)** — what the server offers, every supported client, and how the assistant uses
-  `cardinal_init`.
+- **[MCP Server](/mcp-server)** — its [requirements](/mcp-server#requirements), every supported client
+  ([Claude](/mcp-server#connect-claude), [Codex](/mcp-server#connect-codex),
+  [other agents](/mcp-server#connect-other-agents)), the [tools](/mcp-server#what-the-assistant-gets) the
+  assistant gets, and [how to use them](/mcp-server#using-it).
 - **[Roles & Permissions](/cockpit/roles-and-permissions)** — what the agent user is allowed to do.
 - **[Managing Users](/cockpit/managing-users)** — the agent user's row: its tokens, status and deletion.
 - **[Initialize the Cardinal SDK](/cockpit/initialize-the-cardinal-sdk)** — the same values in your own code.
