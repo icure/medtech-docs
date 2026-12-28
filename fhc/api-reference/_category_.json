@@ -1,0 +1,10 @@
+{
+  "label": "API reference",
+  "position": 3,
+  "link": {
+    "type": "generated-index",
+    "title": "API reference",
+    "slug": "/api-reference",
+    "description": "The Freehealth Connector endpoints, by domain. Every running instance also serves its live OpenAPI description at /swagger-ui.html and /v3/api-docs."
+  }
+}
